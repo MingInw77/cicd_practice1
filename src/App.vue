@@ -161,7 +161,7 @@ import PlaceCard from './components/PlaceCard.vue'
 .arrow {
   font-size: 18px;
   color: #52b788;
-  transition: transform 0.25s ease;
+  transition: transform 0.25s ease; 
 }
 
 .place-item:hover .arrow {
